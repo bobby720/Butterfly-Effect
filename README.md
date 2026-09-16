@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # StayFlow — Fixed Hotel Booking Monolith
 
 This version fixes the hotel browsing flow and adds SMTP email integration.
@@ -174,3 +175,6 @@ For a real deployment:
 
 ### Important
 Never put a real Gmail App Password in source code or commit it to Git. Revoke any App Password that has been exposed and create a new one.
+=======
+# Hotel-management-System-
+>>>>>>> f7128e70e98ed317e92d8755df4d6a6fcafefb6a
